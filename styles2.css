@@ -1,0 +1,699 @@
+/* RESET */
+
+body {
+  margin: 0;
+  background: #0e0603;
+  overflow-x: hidden;
+}
+
+
+/* NAVBAR */
+
+.rune-navbar {
+  background: #fff;
+  height: 167px;
+  border-bottom: 9px solid #6d3d1e;
+}
+
+.rune-logo img {
+  with: 92%;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Calibri', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #1c1c1c;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #8d5b34;
+}
+
+.rune-socials a {
+  color: #5d5d5d;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.rune-socials a:hover {
+  color: #8d5b34;
+}
+
+
+/* HERO */
+
+.hero-section {
+  position: relative;
+  height: calc(100vh - 110px);
+
+
+
+  background-image: url('images/hero_bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+  max-height: 1035px;
+   border-bottom: 50px solid #472d1d;
+}
+
+
+/* DARK OVERLAY */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+
+
+  z-index: 1;
+}
+
+
+/* CONTENT */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  padding-left: 90px;
+ /* max-width: 700px;*/
+}
+
+.hero-content h1 {
+font-size: 82px;
+  font-family: "Cinzel";
+  color: rgb(254, 254, 254);
+  text-transform: uppercase;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.hero-content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 30px;
+  line-height: 1.5;
+  font-weight: 300;
+
+  color: #e3ddd7;
+
+  max-width: 852px;
+
+  margin-bottom: 48px;
+}
+
+
+/* BUTTON */
+
+.rune-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  height: 64px;
+  padding: 0 36px;
+
+  background: #f4f1ed;
+  color: #141414;
+
+  border-radius: 6px;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+
+  transition: 0.3s;
+}
+
+.rune-btn:hover {
+  background: #d8c4ae;
+  color: #141414;
+}
+
+
+/* PRODUCTS */
+
+.hero-products {
+  position: relative;
+  z-index: 2;
+
+  height: 100%;
+}
+
+
+/* =========================
+   CROSSLANDS SECTION
+========================= */
+
+.crosslands-section {
+  background: #F4F4F4;
+  background-image: url('images/crosslands_bg.jpg');
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: contain;
+  overflow: hidden;
+  border-bottom: 50px solid #472d1d;
+  min-height: 970px;
+}
+
+@media (max-width: 991px) {
+
+  .crosslands-art {
+
+    min-height: 420px;
+
+    background-image: url('images/crosslands-mobile.jpg');
+
+    background-position: center top;
+  }
+
+}
+/* LEFT PANEL */
+
+.crosslands-content {
+  padding: 90px 90px;
+  position: relative;
+  z-index: 2;
+}
+
+
+/* TITLE */
+
+.crosslands-content h2 {
+  font-family: "Cinzel", serif;
+  font-size: 84px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #111;
+
+  margin-bottom: 28px;
+}
+
+
+/* SUBTITLE */
+
+.crosslands-content h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+
+  color: #111;
+
+  margin-bottom: 46px;
+}
+
+
+/* DESCRIPTION */
+
+.crosslands-content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  line-height: 1.55;
+  font-weight: 300;
+
+  color: #2a2a2a;
+
+  max-width: 760px;
+
+  margin-bottom: 54px;
+}
+
+
+/* FEATURES */
+
+.crosslands-features {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+
+  margin-bottom: 60px;
+}
+
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+
+.feature-item i {
+  font-size: 52px;
+  color: #111;
+}
+
+
+.feature-item span {
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #111;
+}
+
+
+/* BUTTONS */
+
+.crosslands-buttons {
+  display: flex;
+  gap: 22px;
+}
+
+
+.buy-btn,
+.learn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 72px;
+  padding: 0 42px;
+
+  text-decoration: none;
+
+  border-radius: 4px;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+
+/* BUY */
+
+.buy-btn {
+  background: #efb12c;
+  color: #111;
+}
+
+.buy-btn:hover {
+  background: #d79b1d;
+  color: #111;
+}
+
+
+/* PLAY */
+
+.learn-btn {
+  background: #070016;
+  color: #fff;
+}
+
+.learn-btn:hover {
+  background: #160033;
+  color: #fff;
+}
+
+
+/* RIGHT IMAGE */
+
+.crosslands-art {
+  height: 100%;
+}
+
+
+.crosslands-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   VEIL DUEL SECTION
+========================= */
+
+.veil-duel-section {
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 50px solid #472d1d;
+    
+}
+
+/* =========================
+   LEFT IMAGE
+========================= */
+
+.veil-duel-image {
+    height: 100%;
+
+    background-image: url("images/veil-duel-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.veil-duel-image {
+    width: 100%;
+}
+
+/* =========================
+   RIGHT CONTENT
+========================= */
+
+.veil-duel-content {
+    background: #0d0814;
+    min-height: 950px;
+    
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-left: 200px;
+    padding-right: 90px;
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+.veil-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    margin-bottom: 40px;
+}
+
+.veil-header h2 {
+    font-family: "Cinzel", serif;
+    font-size: 5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+
+    color: #f4f0ea;
+
+    margin: 0;
+}
+
+.playtest-badge {
+    background: #66616d;
+
+    color: white;
+
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+
+    padding: 10px 24px;
+
+    border-radius: 4px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.veil-description {
+    font-size: 2rem;
+    line-height: 1.5;
+
+    color: #ddd6d0;
+
+    max-width: 760px;
+
+    margin-bottom: 70px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.veil-features {
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+
+    margin-bottom: 70px;
+}
+
+.veil-feature {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.veil-feature img {
+
+
+    object-fit: contain;
+}
+
+.veil-feature span {
+    font-size: 2rem;
+    letter-spacing: 1px;
+
+    color: white;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.veil-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+
+    background: #f3b32a;
+    color: black;
+
+    text-decoration: none;
+
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    padding: 15px 100px;
+
+    border-radius: 4px;
+
+    transition: 0.25s ease;
+}
+
+.veil-btn:hover {
+    background: #ffca55;
+    color: black;
+}
+
+/* =========================
+   VIDEOS SECTION
+========================= */
+
+.videos-section {
+    background: #0d0814;
+
+    padding-top: 50px;
+    padding-bottom: 120px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.videos-title {
+    font-family: "Cinzel", serif;
+    font-size: 5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+
+    color: #f4f0ea;
+
+    margin-bottom: 60px;
+}
+
+/* =========================
+   VIDEO CARD
+========================= */
+
+.video-card {
+    display: block;
+
+    text-decoration: none;
+}
+
+.video-card img {
+    width: 100%;
+
+    border-radius: 18px;
+
+    display: block;
+
+    transition: transform 0.3s ease,
+                opacity 0.3s ease;
+}
+
+.video-card:hover img {
+    transform: scale(1.02);
+
+    opacity: 0.92;
+}
+
+/* =========================
+   VIDEO TITLE
+========================= */
+
+.video-card h3 {
+    font-size: 1.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+
+    color: white;
+
+    margin-top: 22px;
+
+    transition: color 0.25s ease;
+}
+
+.video-card:hover h3 {
+    color: #f3b32a;
+}
+
+.videos-section .container-fluid {
+    padding-left: 300px;
+    padding-right: 300px;
+}
+
+/* =========================
+   NEWSLETTER SECTION
+========================= */
+
+.newsletter-section {
+    background: #472D1E;
+   
+
+    padding-top: 90px;
+    padding-bottom: 90px;
+
+}
+
+.newsletter-section .container-fluid {
+    padding-left: 0px; !important
+    padding-right: 0px;
+    background: #472D1E;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.newsletter-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px;
+            padding-left: 150px;
+    padding-right: 150px;
+    background: #472D1E;
+     min-height: 400px;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.newsletter-content {
+    max-width: none;
+}
+
+.newsletter-content h2 {
+    font-family: "Cinzel", serif;
+    font-size: 5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.1;
+
+    color: #f4f0ea;
+
+    margin-bottom: 34px;
+}
+
+.newsletter-content p {
+    font-size: 2rem;
+    line-height: 1.5;
+
+    color: #f1e8df;
+
+    margin: 0;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.newsletter-form-wrapper {
+    width: 100%;
+    max-width: 900px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 22px;
+
+    margin-bottom: 26px;
+}
+
+.newsletter-form input {
+    flex: 1;
+
+    height: 78px;
+
+    border: none;
+    outline: none;
+
+    background: #efefef;
+
+    padding-left: 24px;
+    padding-right: 24px;
+
+    font-size: 1.5rem;
+
+    border-radius: 4px;
+}
+
+.newsletter-form button {
+    height: 78px;
+
+    border: none;
+
+    background: #f3b32a;
+    color: black;
+
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    padding-left: 46px;
+    padding-right: 46px;
+
+    border-radius: 4px;
+
+    transition: 0.25s ease;
+}
+
+.newsletter-form button:hover {
+    background: #ffca55;
+}
+
+.newsletter-note {
+    font-size: 1.4rem;
+
+    color: #f1e8df;
+}
