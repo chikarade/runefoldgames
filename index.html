@@ -66,6 +66,15 @@
 <meta name="twitter:description" content="Independent game studio focused on creating deep, atmospheric card game systems with meaningful choices.">
 <meta name="twitter:image" content="https://runefoldgames.com/images/og-image.jpg">
 
+     <!--==============================
+	    Google
+	============================== -->
+
+<meta name="description" content="Runefold Games is an independent game studio creating atmospheric card games with meaningful choices.">
+
+<meta name="robots" content="index,follow">
+
+<link rel="canonical" href="https://runefoldgames.com/">
 </head>
 
 <body>
@@ -387,12 +396,14 @@
 
         <div class="newsletter-right">
 
-            <form class="newsletter-form">
+            <form class="newsletter-form" id="newsletter-form">
 
-                <input
-                    type="email"
-                    placeholder=""
-                >
+        <input
+           type="email"
+           id="newsletter-email"
+           placeholder="Enter your email"
+           required
+        >
 
                 <button type="submit">
                     SUBSCRIBE
@@ -589,6 +600,45 @@ interaction between cards.</p>
     });
 
 </script>
+<script>
+const form = document.getElementById("newsletter-form");
 
+form.addEventListener("submit", async (e) => {
+
+    e.preventDefault();
+
+    const email = document.getElementById("newsletter-email").value;
+
+    const response = await fetch("/.netlify/functions/subscribe", {
+
+        method: "POST",
+
+        headers: {
+            "Content-Type": "application/json"
+        },
+
+        body: JSON.stringify({
+            email
+        })
+
+    });
+
+    if (response.ok) {
+
+        alert("Thank you for subscribing!");
+
+        form.reset();
+
+    } else {
+
+    const error = await response.text();
+    console.error(error);
+
+    alert("Subscription failed. Please try again.");
+
+}
+
+});
+</script>
 </body>
 </html>
